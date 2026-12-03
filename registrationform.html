@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPL Season 5 Player Registration</title>
+<style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; color: #333; }
+    .container { max-width: 500px; margin: 0 auto; background: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+    h1 { text-align: center; color: #1a73e8; margin-bottom: 5px; font-size: 24px; }
+    h3 { text-align: center; color: #555; margin-top: 0; margin-bottom: 20px; font-size: 16px; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; margin-bottom: 5px; font-weight: 600; color: #555; }
+    input[type="text"], input[type="number"], select { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; font-size: 15px; }
+    input:focus, select:focus { border-color: #1a73e8; outline: none; }
+    .btn-submit { width: 100%; padding: 12px; background-color: #1a73e8; color: white; border: none; border-radius: 6px; font-size: 17px; font-weight: bold; cursor: pointer; transition: background 0.3s; margin-top: 15px; }
+    .btn-submit:hover { background-color: #1669c1; }
+    .btn-crickpro { display: block; width: 100%; padding: 12px; background-color: #ff6b00; color: white; border: none; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; text-align: center; text-decoration: none; box-sizing: border-box; transition: background 0.3s; }
+    .btn-crickpro:hover { background-color: #e05e00; }
+    .info-box { background-color: #e7f1ff; border-left: 5px solid #1a73e8; padding: 15px; margin-bottom: 20px; border-radius: 5px; }
+    .info-box p { margin: 5px 0; color: #0d47a1; font-size: 14px; }
+    .step-title { font-weight: bold; color: #1a73e8; margin-top: 20px; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+    #playerCard { display: none; background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); color: white; padding: 20px; border-radius: 10px; margin-top: 20px; }
+    #playerCard h2 { text-align: center; margin: 0 0 15px 0; font-size: 20px; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 10px; }
+    #playerCard p { margin: 8px 0; font-size: 15px; }
+    #playerCard p strong { display: inline-block; width: 100px; color: #ffd700; }
+    .action-buttons { display: none; margin-top: 15px; }
+    .btn-whatsapp { display: block; width: 100%; padding: 12px; background-color: #25d366; color: white; border: none; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; text-align: center; text-decoration: none; box-sizing: border-box; margin-bottom: 10px; }
+    .btn-whatsapp:hover { background-color: #1da851; }
+    .note-text { font-size: 13px; color: #555; text-align: center; margin-top: 10px; background: #fff8e1; padding: 10px; border-radius: 6px; border: 1px solid #ffe082; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>SAGDAHA PREMIER LEAGUE (SPL)</h1>
+    <h3>SEASON 5 | PLAYER REGISTRATION</h3>
+
+    <div class="info-box">
+        <p><strong>स्वागत है खिलाड़ी!</strong></p>
+        <p>1. पहले नीचे अपना विवरण भरकर <strong>SPL Player Card</strong> बनाएँ और कमेटी को WhatsApp करें।</p>
+        <p>2. ऑक्शन पूल में नाम पक्का करने के लिए <strong>CrickPro</strong> लिंक पर भी रजिस्ट्रेशन जरूर करें।</p>
+        <div style="margin-top: 12px;">
+            <a class="btn-crickpro" href="https://auction.crickpro.com/invitation/74/Y4nUVVWtSTvVPD41tZO0ckwLQusVOunmSK0NiqDu" target="_blank">
+                🏏 Direct CrickPro Auction Registration
+            </a>
+        </div>
+    </div>
+
+    <form id="splForm">
+        <div class="form-group">
+            <label for="playerName">पूरा नाम (Full Name)</label>
+            <input type="text" id="playerName" name="playerName" placeholder="उदाहरण: राहुल कुमार" required>
+        </div>
+        <div class="form-group">
+            <label for="playerVillage">गाँव/शहर (Village/City)</label>
+            <input type="text" id="playerVillage" name="playerVillage" placeholder="उदाहरण: सगदाहा" required>
+        </div>
+        <div class="form-group">
+            <label for="playerMobile">मोबाइल नंबर (Mobile Number)</label>
+            <input type="number" id="playerMobile" name="playerMobile" placeholder="उदाहरण: 9876543210" required>
+        </div>
+
+        <div class="step-title">खिलाड़ी की जानकारी (Playing Details)</div>
+
+        <div class="form-group">
+            <label for="playerRole">मुख्य भूमिका (Main Role)</label>
+            <select id="playerRole" name="playerRole" required>
+                <option value="">-- चुनें --</option>
+                <option value="Batter">बल्लेबाज (Batter)</option>
+                <option value="Bowler">गेंदबाज (Bowler)</option>
+                <option value="All-Rounder">ऑलराउंडर (All-Rounder)</option>
+                <option value="Wicket Keeper">विकेट कीपर (Wicket Keeper)</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="battingStyle">बैटिंग स्टाइल (Batting Style)</label>
+            <select id="battingStyle" name="battingStyle" required>
+                <option value="">-- चुनें --</option>
+                <option value="Right Handed">Right Handed</option>
+                <option value="Left Handed">Left Handed</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="bowlingStyle">गेंदबाजी स्टाइल (Bowling Style)</label>
+            <select id="bowlingStyle" name="bowlingStyle" required>
+                <option value="">-- चुनें --</option>
+                <option value="None/N/A">None/N/A</option>
+                <option value="Right-arm Fast">Right-arm Fast</option>
+                <option value="Right-arm Medium">Right-arm Medium</option>
+                <option value="Right-arm Off-break">Right-arm Off-break</option>
+                <option value="Leg-break">Leg-break</option>
+                <option value="Left-arm Fast">Left-arm Fast</option>
+                <option value="Left-arm Medium">Left-arm Medium</option>
+                <option value="Slow Left-arm Orthodox">Slow Left-arm Orthodox</option>
+                <option value="Left-arm Chinaman">Left-arm Chinaman</option>
+            </select>
+        </div>
+
+        <div class="step-title">जर्सी की जानकारी (Jersey Details)</div>
+        
+        <div class="form-group">
+            <label for="jerseySize">टी-शर्ट साइज़ (T-Shirt Size)</label>
+            <select id="jerseySize" name="jerseySize" required>
+                <option value="">-- चुनें --</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="2XL">2XL</option>
+                <option value="3XL">3XL</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="jerseyNumber">पसंदीदा जर्सी नंबर (Preferred Number)</label>
+            <input type="number" id="jerseyNumber" name="jerseyNumber" placeholder="उदाहरण: 7 (optional)" min="1" max="99">
+        </div>
+
+        <button type="button" class="btn-submit" onclick="generatePlayerCard()">अपना SPL Card बनाएँ</button>
+    </form>
+
+    <div id="playerCard">
+        <h2>🏆 SPL Season 5 - Player Card</h2>
+        <p><strong>नाम:</strong> <span id="cardName"></span></p>
+        <p><strong>गाँव:</strong> <span id="cardVillage"></span></p>
+        <p><strong>मोबाइल:</strong> <span id="cardMobile"></span></p>
+        <p><strong>रोल:</strong> <span id="cardRole"></span></p>
+        <p><strong>बैटिंग:</strong> <span id="cardBatting"></span></p>
+        <p><strong>बॉलिंग:</strong> <span id="cardBowling"></span></p>
+        <p><strong>जर्सी:</strong> <span id="cardJerseySize"></span> (No. <span id="cardJerseyNumber"></span>)</p>
+    </div>
+
+    <div id="actionButtons" class="action-buttons">
+        <a id="whatsappBtn" class="btn-whatsapp" href="#" target="_blank">1️⃣ WhatsApp पर कमेटी को भेजें</a>
+        <a class="btn-crickpro" href="https://auction.crickpro.com/invitation/74/Y4nUVVWtSTvVPD41tZO0ckwLQusVOunmSK0NiqDu" target="_blank">2️⃣ CrickPro पर ऑफिशियल रजिस्ट्रेशन पूरा करें</a>
+        <div class="note-text">
+            ⚠️ <strong>जरूरी सूचना:</strong> WhatsApp पर डिटेल भेजने के बाद ऊपर दिए गए <strong>CrickPro</strong> बटन पर क्लिक करके फोटो के साथ अपना फाइनल रजिस्ट्रेशन जरूर पूरा करें।
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function generatePlayerCard() {
+        const name = document.getElementById('playerName').value.trim();
+        const village = document.getElementById('playerVillage').value.trim();
+        const mobile = document.getElementById('playerMobile').value.trim();
+        const role = document.getElementById('playerRole').value;
+        const batting = document.getElementById('battingStyle').value;
+        const bowling = document.getElementById('bowlingStyle').value;
+        const jerseySize = document.getElementById('jerseySize').value;
+        const jerseyNumber = document.getElementById('jerseyNumber').value.trim() || 'N/A';
+
+        if (!name || !village || !mobile || !role || !batting || !bowling || !jerseySize) {
+            alert("कृपया सभी अनिवार्य फ़ील्ड भरें।");
+            return;
+        }
+
+        document.getElementById('cardName').innerText = name;
+        document.getElementById('cardVillage').innerText = village;
+        document.getElementById('cardMobile').innerText = mobile;
+        document.getElementById('cardRole').innerText = role;
+        document.getElementById('cardBatting').innerText = batting;
+        document.getElementById('cardBowling').innerText = bowling;
+        document.getElementById('cardJerseySize').innerText = jerseySize;
+        document.getElementById('cardJerseyNumber').innerText = jerseyNumber;
+
+        document.getElementById('splForm').style.display = 'none';
+        document.getElementById('playerCard').style.display = 'block';
+        document.getElementById('actionButtons').style.display = 'block';
+
+        // अपनी कमेटी का WhatsApp नंबर यहाँ बदलें (91 + 10 अंकों का मोबाइल नंबर)
+        const committeeNumber = "919525863654"; 
+        const message = `🏏 *SPL SEASON 5 - PLAYER REGISTRATION* 🏏\n\n` +
+                        `*नाम:* ${name}\n` +
+                        `*गाँव:* ${village}\n` +
+                        `*मोबाइल:* ${mobile}\n` +
+                        `*रोल:* ${role}\n` +
+                        `*बैटिंग:* ${batting}\n` +
+                        `*बॉलिंग:* ${bowling}\n` +
+                        `*जर्सी:* ${jerseySize} (No. ${jerseyNumber})\n\n` +
+                        `✅ CrickPro Link: https://auction.crickpro.com/invitation/74/Y4nUVVWtSTvVPD41tZO0ckwLQusVOunmSK0NiqDu`;
+        
+        const whatsappUrl = `https://wa.me/${committeeNumber}?text=${encodeURIComponent(message)}`;
+        document.getElementById('whatsappBtn').setAttribute('href', whatsappUrl);
+    }
+</script>
+
+</body>
+</html>
